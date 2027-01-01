@@ -173,14 +173,17 @@ def main():
     generic = [x[2] for x in sorted(generic, reverse=True)[:CAP]]
     all_lines = []
     for cc in REGIONS:
-        lines = [x[2] for x in sorted(pools[cc], reverse=True)[:CAP]]
+        ranked = [x[2] for x in sorted(pools[cc], reverse=True)]
+        lines = ranked[:CAP]
         with open(f"{cc.lower()}.txt", "w", encoding="utf-8") as f:
             f.write("\n".join(lines) + "\n")
-        all_lines += lines
+        all_lines += ranked[:60]  # all.txt: best 60 per region = 300 total
         print(cc, len(lines))
-    print("generic", len(generic), "domains", len(domains))
+    if len(all_lines) < 300:  # fill shortfall (e.g. KR < 60) with best generic
+        all_lines += generic[:300 - len(all_lines)]
+    print("generic", len(generic), "domains", len(domains), "all", len(all_lines))
     with open("all.txt", "w", encoding="utf-8") as f:
-        f.write("\n".join(all_lines + generic) + "\n")
+        f.write("\n".join(all_lines) + "\n")
     with open("domains.txt", "w", encoding="utf-8") as f:
         f.write("\n".join(domains) + "\n")
 
