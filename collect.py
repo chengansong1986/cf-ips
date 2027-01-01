@@ -125,7 +125,7 @@ def main():
             if not m:
                 continue
             ip, port, tag = m.group(1), m.group(2), m.group(3)
-            if ip in PROMO:
+            if ip in PROMO or port != "443":
                 continue
             cc = forced or region_of(tag)
             if cc is None:
