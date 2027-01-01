@@ -12,3 +12,6 @@ Cloudflare preferred IPs for JP / KR / SG / US / HK, collected from public sourc
 - ALL: https://raw.githubusercontent.com/chengansong1986/cf-ips/main/all.txt
 
 Region labels come from the sources; actual Cloudflare anycast landing depends on your own network.
+- Domains: https://raw.githubusercontent.com/chengansong1986/cf-ips/main/domains.txt
+
+Sources: tiancheng, s5gy, gslege, MJZ, LancelotRar, joname, svip-s, love-ztm, zip.cm, wetest, uouin, cfyes, cmliu, luoli, xinyitang3, vvhan, yxip, IPDB, VPS789 domains. Failing sources are skipped automatically.
