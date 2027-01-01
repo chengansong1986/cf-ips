@@ -1,4 +1,4 @@
-# SG preferred IPs, updated 2027-01-01 20:26 CST, 300 entries
+# SG preferred IPs, updated 2027-01-01 20:27 CST, 300 entries
 188.253.125.115:443#SG 🇸🇬
 54.179.237.30:443#SG 🇸🇬
 188.253.120.205:443#SG 🇸🇬

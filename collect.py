@@ -80,7 +80,36 @@ def score_of(tag):
     # speed-known first (desc), then low latency, source order breaks ties
     return (1 if speed else 0, speed, -lat)
 
+INDEX_URLS = [
+    "https://raw.githubusercontent.com/free-nodes/bestcf/main/README.md",
+]
+URL_RE = re.compile(r"https://[^\s)\]\"'<>]+?\.txt")
+
+def discover(known):
+    """Auto-discover new subscription sources from index pages."""
+    found = []
+    for idx in INDEX_URLS:
+        try:
+            text = fetch(idx)
+        except Exception as e:
+            print(f"skip index {idx}: {e}")
+            continue
+        for url in URL_RE.findall(text):
+            url = url.rstrip(".,")
+            if url in known or "ipv6" in url.lower():
+                continue
+            known.add(url)
+            found.append(url)
+    print(f"discovered {len(found)} new sources")
+    return found[:60]
+
 def main():
+    known = {u for u, _ in SOURCES} | set(PURE_SOURCES) | set(DOMAIN_SOURCES)
+    for url in discover(known):
+        if "/domain/" in url or "/vps789/" in url:
+            DOMAIN_SOURCES.append(url)
+        else:
+            SOURCES.append((url, None))
     pools = {cc: [] for cc in REGIONS}
     seen = {cc: set() for cc in REGIONS}
     generic, generic_seen = [], set()

@@ -1,4 +1,4 @@
-# preferred domains, updated 2027-01-01 20:26 CST, 170 entries
+# preferred domains, updated 2027-01-01 20:27 CST, 200 entries
 store.ubi.com:443#优选域名
 serviceshub.samsclub.com:443#优选域名
 www.allianz.com:443#优选域名
@@ -169,3 +169,33 @@ cf.777791.xyz:443#优选域名
 down.anycast.mom:443#优选域名
 cd.cloudflare.19931110.xyz:443#优选域名
 ct.090227.xyz:443#优选域名
+ubuntu.com.cn:443#优选域名
+www.nestle.com.cn:443#优选域名
+ir.yuntongxun.com:443#优选域名
+70mai.store:443#优选域名
+fossilchina.cn:443#优选域名
+52pojie.org:443#优选域名
+jebsen.com:443#优选域名
+tomleemusic.com.hk:443#优选域名
+www.hthkh.com:443#优选域名
+www.caritas.org.hk:443#优选域名
+www.aeon.com.hk:443#优选域名
+www.aeon.info:443#优选域名
+news.cathaypacific.com:443#优选域名
+hongkongairport.com:443#优选域名
+foodpanda.hk:443#优选域名
+sasa.com:443#优选域名
+www.stheadline.com:443#优选域名
+www.mplus.org.hk:443#优选域名
+citysuper.com.hk:443#优选域名
+yesstyle.com:443#优选域名
+www.yata.hk:443#优选域名
+pfizer.com.hk:443#优选域名
+cyberport.com.hk:443#优选域名
+advantech.com:443#优选域名
+leyun.cloud:443#优选域名
+newsmarket.com.tw:443#优选域名
+www.buy123.com.tw:443#优选域名
+www.pcone.com.tw:443#优选域名
+104.com.tw:443#优选域名
+lac.com.tw:443#优选域名
