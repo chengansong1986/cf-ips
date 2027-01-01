@@ -1,4 +1,4 @@
-# HK preferred IPs, updated 2027-01-01 20:21 CST, 78 entries
+# HK preferred IPs, updated 2027-01-01 20:23 CST, 78 entries
 8.210.93.48:443#HK 🇭🇰
 45.221.115.20:443#HK 🇭🇰
 154.85.20.127:2083#HK 🇭🇰

@@ -1,4 +1,4 @@
-# JP/KR/SG/US/HK preferred IPs, updated 2027-01-01 20:21 CST, 422 entries
+# JP/KR/SG/US/HK preferred IPs, updated 2027-01-01 20:23 CST, 422 entries
 177.0.143.32:443#JP 🇯🇵
 202.182.111.175:443#JP 🇯🇵
 45.192.243.177:2053#JP 🇯🇵
