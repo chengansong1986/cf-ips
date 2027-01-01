@@ -1,4 +1,4 @@
-# JP preferred IPs, updated 2027-01-01 20:27 CST, 277 entries
+# JP preferred IPs, updated 2027-01-01 20:31 CST, 277 entries
 5.34.220.81:443#JP 🇯🇵
 202.144.194.241:443#JP 🇯🇵
 183.60.58.254:2053#JP 🇯🇵

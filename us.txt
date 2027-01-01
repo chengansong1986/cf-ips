@@ -1,4 +1,4 @@
-# US preferred IPs, updated 2027-01-01 20:27 CST, 300 entries
+# US preferred IPs, updated 2027-01-01 20:31 CST, 300 entries
 154.26.190.226:8443#US 🇺🇸
 188.255.157.136:443#US 🇺🇸
 172.66.147.151:443#US 🇺🇸

@@ -1,4 +1,4 @@
-# KR preferred IPs, updated 2027-01-01 20:27 CST, 61 entries
+# KR preferred IPs, updated 2027-01-01 20:31 CST, 61 entries
 119.28.162.39:8443#KR 🇰🇷
 168.107.32.255:443#KR 🇰🇷
 168.107.14.233:443#KR 🇰🇷

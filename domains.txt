@@ -1,4 +1,4 @@
-# preferred domains, updated 2027-01-01 20:27 CST, 200 entries
+# preferred domains, updated 2027-01-01 20:31 CST, 200 entries
 store.ubi.com:443#优选域名
 serviceshub.samsclub.com:443#优选域名
 www.allianz.com:443#优选域名
