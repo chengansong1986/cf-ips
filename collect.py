@@ -137,7 +137,7 @@ def main():
             if ip in seen[cc]:
                 continue
             seen[cc].add(ip)
-            pools[cc].append((score_of(tag), -len(pools[cc]), f"{ip}:{port}#{cc} {FLAGS[cc]}"))
+            pools[cc].append((score_of(tag), -len(pools[cc]), f"{ip}:{port}#{cc}"))
             added += 1
         print(f"{url} -> +{added}")
     for url in PURE_SOURCES:
@@ -175,16 +175,13 @@ def main():
     for cc in REGIONS:
         lines = [x[2] for x in sorted(pools[cc], reverse=True)[:CAP]]
         with open(f"{cc.lower()}.txt", "w", encoding="utf-8") as f:
-            f.write(f"# {cc} preferred IPs, updated {now} CST, {len(lines)} entries\n")
             f.write("\n".join(lines) + "\n")
         all_lines += lines
         print(cc, len(lines))
     print("generic", len(generic), "domains", len(domains))
     with open("all.txt", "w", encoding="utf-8") as f:
-        f.write(f"# JP/KR/SG/US/HK + generic preferred IPs, updated {now} CST, {len(all_lines)+len(generic)} entries\n")
         f.write("\n".join(all_lines + generic) + "\n")
     with open("domains.txt", "w", encoding="utf-8") as f:
-        f.write(f"# preferred domains, updated {now} CST, {len(domains)} entries\n")
         f.write("\n".join(domains) + "\n")
 
 if __name__ == "__main__":
