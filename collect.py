@@ -17,6 +17,8 @@ SOURCES = []
 for cc in REGIONS:  # per-region sources
     SOURCES.append((f"{B}/tiancheng/{cc.lower()}.txt", cc))
     SOURCES.append((f"{B}/s5gy/{cc.lower()}.txt", cc))
+for cc in REGIONS:  # YM aggregator per-region (fills KR etc.)
+    SOURCES.append((f"https://cfip.ymblog.cc.cd/sub?regions={cc}&count=100&port=443", cc))
 for cc in ["JP", "SG", "US"]:
     SOURCES.append((f"{B}/gslege/{cc}.txt", cc))
 SOURCES += [
@@ -57,7 +59,11 @@ def fetch(url):
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read().decode("utf-8", "ignore")
 
+CN = {"日本": "JP", "韩国": "KR", "新加坡": "SG", "美国": "US", "香港": "HK"}
 def region_of(tag):
+    for cn, cc in CN.items():
+        if cn in tag:
+            return cc
     tag = tag.upper()
     for cc in REGIONS:
         if re.search(rf"\b{cc}\b", tag):
